@@ -1,0 +1,13 @@
+{
+  "name": "ghost-game-lobby",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small WebSocket lobby and room-code registry for a Unity WebGL game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
